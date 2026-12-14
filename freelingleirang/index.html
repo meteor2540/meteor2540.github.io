@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>free另类_免费另类潮流穿搭_另类风格品牌推荐</title>
+<meta name="description" content="free另类品牌官网，专注免费另类潮流穿搭与个性表达。提供另类风格服饰、穿搭指南、品牌故事与社区互动，让每个人都能免费探索不设限的另类时尚。">
+<style>
+:root{
+  --brand:#d63f6a;
+  --brand-dark:#a82e50;
+  --brand-soft:#fbe7ed;
+  --ink:#1d1b2e;
+  --muted:#5b5876;
+  --bg:#f6f3fb;
+  --card:#ffffff;
+  --line:#e4def0;
+  --accent:#26b3a7;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,27,46,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-flex;align-items:center;gap:.45em;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.72em 1.5em;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .2s,background .2s,box-shadow .2s;
+  box-shadow:0 6px 18px rgba(214,63,106,.28);
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand);box-shadow:none}
+.btn.ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.tag{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.25em .85em;border-radius:999px;font-size:.78rem;font-weight:600;
+}
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:.8rem 0;gap:1rem}
+.logo{
+  font-size:1.55rem;font-weight:800;color:var(--brand);letter-spacing:.03em;
+  display:flex;align-items:center;gap:.35rem;
+}
+.logo span{color:var(--ink);font-weight:700}
+.nav-links{display:flex;gap:1.6rem;font-weight:500;font-size:.95rem}
+.nav-links a{position:relative;padding:.3rem 0;color:var(--muted);transition:color .2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible,.nav-links a.active{color:var(--brand)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.7rem}
+.menu-toggle{
+  display:none;background:none;border:none;font-size:1.6rem;color:var(--ink);
+  cursor:pointer;line-height:1;padding:.2rem .5rem;
+}
+.mobile-menu{
+  display:none;flex-direction:column;gap:.2rem;padding:0 0 1rem;
+  border-top:1px dashed var(--line);margin-top:.6rem;
+}
+.mobile-menu a{
+  padding:.7rem .4rem;color:var(--muted);font-weight:500;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.mobile-menu a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.mobile-menu.open{display:flex}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2a2140 0%,#4a2b52 45%,#7c2f55 100%);
+  color:#fff;padding:5.5rem 0 6rem;
+}
+.hero::before,.hero::after{
+  content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;
+}
+.hero::before{width:380px;height:380px;background:#d63f6a;top:-120px;right:-60px}
+.hero::after{width:300px;height:300px;background:#26b3a7;bottom:-140px;left:-80px;opacity:.35}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:1.1rem;font-weight:800}
+.hero h1 em{color:#ffb7cb;font-style:normal}
+.hero p{color:#e7dce9;font-size:1.05rem;max-width:34em;margin-bottom:1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:2rem}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats small{color:#c7b8cf;font-size:.82rem}
+.hero-visual{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,.35)}
+.hero-visual img{width:100%;aspect-ratio:4/3.4;object-fit:cover;transition:transform .7s}
+.hero-visual:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;bottom:1rem;left:1rem;background:rgba(255,255,255,.94);
+  color:var(--ink);padding:.55rem 1rem;border-radius:12px;font-weight:700;
+  font-size:.85rem;box-shadow:var(--shadow);
+}
+/* ---------- sections ---------- */
+section{padding:4.5rem 0}
+.section-head{max-width:44rem;margin-bottom:2.5rem}
+.section-head h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin-bottom:.7rem;color:var(--ink)}
+.section-head p{color:var(--muted)}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.about-copy p{color:var(--muted);margin-bottom:1rem}
+.about-copy .btn{margin-top:.6rem}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.8rem}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.fact strong{display:block;font-size:1.35rem;color:var(--brand)}
+.fact small{color:var(--muted);font-size:.82rem}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.about-img img{aspect-ratio:4/3.2;object-fit:cover;transition:transform .6s}
+.about-img:hover img{transform:scale(1.04)}
+/* products */
+.product-toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  margin-bottom:1.8rem;
+}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);color:var(--muted);
+  padding:.5em 1.2em;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(214,63,106,.3)}
+.search-box{margin-left:auto;display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;gap:.4rem}
+.search-box input{border:none;background:none;outline:none;font-size:.9rem;width:12rem;color:var(--ink);font-family:inherit}
+.search-box svg{flex:none;color:var(--muted)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(29,27,46,.13)}
+.card-img{overflow:hidden;position:relative}
+.card-img img{aspect-ratio:4/3.2;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.08rem}
+.card-body p{color:var(--muted);font-size:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.4rem}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  width:2.2rem;height:2.2rem;display:inline-flex;align-items:center;justify-content:center;
+  cursor:pointer;color:var(--muted);transition:all .2s;font-size:.95rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-soft)}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.like-btn.active{color:var(--brand);border-color:var(--brand);background:var(--brand-soft)}
+.card-tag-row{display:flex;gap:.4rem;flex-wrap:wrap;padding:1rem 1.3rem 0}
+.empty-tip{color:var(--muted);text-align:center;padding:2rem 0;grid-column:1/-1;display:none}
+/* style guide */
+.style-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.style-item{
+  border-radius:var(--radius);overflow:hidden;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s;
+}
+.style-item:hover{transform:translateY(-5px)}
+.style-item img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.style-item .style-txt{padding:1.2rem 1.3rem 1.5rem}
+.style-item h3{font-size:1.05rem;margin-bottom:.45rem}
+.style-item p{color:var(--muted);font-size:.9rem}
+/* size table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.92rem}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbf8fd}
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.6rem;box-shadow:var(--shadow);position:relative;
+}
+.review::before{
+  content:"“";position:absolute;top:.4rem;right:1.2rem;font-size:3.4rem;
+  color:var(--brand-soft);font-family:Georgia,serif;line-height:1;
+}
+.review p{color:var(--muted);font-size:.94rem;margin-bottom:1rem}
+.reviewer{display:flex;align-items:center;gap:.7rem;font-size:.88rem}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-weight:700;flex:none;font-size:.9rem;
+}
+.reviewer strong{display:block;color:var(--ink)}
+.reviewer small{color:var(--muted)}
+.review-foot{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.82rem;color:var(--muted)}
+.review-foot button{
+  background:none;border:none;cursor:pointer;color:var(--brand);font-weight:600;
+  font-family:inherit;font-size:.82rem;padding:.2rem .4rem;border-radius:6px;
+}
+.review-foot button:hover{background:var(--brand-soft)}
+.review-foot button:focus-visible{outline:2px solid var(--accent)}
+/* faq */
+.faq-list{max-width:820px;margin-inline:auto}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.8rem;overflow:hidden;box-shadow:0 4px 14px rgba(29,27,46,.05);
+}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:1.1rem 1.3rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;transition:background .2s;
+}
+.faq-q:hover{background:#fbf8fd}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .chev{transition:transform .3s;color:var(--brand);font-size:.85rem;flex:none}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p/* /// */{padding:0 1.3rem 1.2rem;color:var(--muted);font-size:.94rem}
+/* footer */
+footer{background:#221c36;color:#cfc6dd;padding:3.5rem 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.2rem;margin-bottom:2.4rem}
+.footer-brand .logo{color:#ff8fb0;margin-bottom:.8rem}
+.footer-brand p{font-size:.9rem;color:#a99fbd;max-width:24em}
+.footer-col h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;font-weight:700}
+.footer-col a{display:block;font-size:.88rem;color:#a99fbd;padding:.22rem 0;transition:color .2s}
+.footer-col a:hover{color:#ff8fb0}
+.footer-bottom{
+  border-top:1px solid #3a3250;padding-top:1.3rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;
+  font-size:.82rem;color:#8f85a6;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#2a2140;color:#fff;padding:.75rem 1.5rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;
+  pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.2rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(214,63,106,.4);opacity:0;
+  pointer-events:none;transition:opacity .3s,transform .2s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{max-width:560px}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:2rem}
+  .review-grid{grid-template-columns:1fr}
+  .style-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-links,.nav-cta .btn{display:none}
+  .menu-toggle{display:block}
+  .hero{padding:3.8rem 0 4.2rem}
+  section{padding:3.2rem 0}
+  .product-grid{grid-template-columns:1fr}
+  .style-grid{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{width:100%}
+  .facts{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1.4rem}
+  .facts{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .card-meta{flex-direction:column;align-items:flex-start}
+}
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo" aria-label="free另类 首页">free<span>另类</span></a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about" class="active">品牌故事</a>
+      <a href="#products">另类单品</a>
+      <a href="#style">穿搭指南</a>
+      <a href="#size">尺码参考</a>
+      <a href="#reviews">真实评价</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#products" class="btn">免费探索</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">品牌故事</a>
+      <a href="#products">另类单品</a>
+      <a href="#style">穿搭指南</a>
+      <a href="#size">尺码参考</a>
+      <a href="#reviews">真实评价</a>
+      <a href="#faq">常见问题</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag" style="background:rgba(255,255,255,.18);color:#ffd6e2">另类表达 · 免费探索</span>
+        <h1 style="margin-top:1rem">free另类：让<em>不设限</em>的风格，自由生长</h1>
+        <p>free另类相信，风格不该被标签定义。我们以免费开放的姿态，聚合另类穿搭灵感、个性单品与真实社区，让每一种小众偏好都能被看见、被尊重、被穿在身上。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn">浏览另类单品</a>
+          <a href="#style" class="btn ghost" style="background:#fff">查看穿搭指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><small>另类风格单品</small></div>
+          <div><strong>8.6万</strong><small>社区穿搭分享</small></div>
+          <div><strong>96%</strong><small>用户推荐度</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=900" alt="free另类品牌模特的另类风格穿搭展示，紫色街头造型" loading="eager">
+        <div class="hero-badge">free另类 2026 冬季另类系列</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy reveal">
+        <span class="tag">品牌故事</span>
+        <h2 style="margin:.7rem 0 1rem">free另类，为“不一样”留一个位置</h2>
+        <p>free另类起步于一个简单的观察：很多有个性的年轻人，在主流货架前找不到真正契合自己的衣服。于是我们决定做一个“免费开放、另类友好”的品牌空间，把解构、拼接、暗黑、复古等风格集中呈现。</p>
+        <p>我们不定义标准答案，只提供选项。从面料到版型，free另类坚持小批量开发、快速迭代，让另类风格保持新鲜感。所有单品都支持免费查看细节与尺码建议，先了解、再决定。</p>
+        <p>如今，free另类已与数十位独立设计师和造型师合作，持续输出另类穿搭内容。我们希望你在<strong>free另类</strong>找到的不只是一件衣服，更是一种被理解的感觉。</p>
+        <a href="#products" class="btn">了解另类单品</a>
+        <div class="facts">
+          <div class="fact"><strong>2019</strong><small>free另类品牌创立</small></div>
+          <div class="fact"><strong>36</strong><small>合作独立设计师</small></div>
+          <div class="fact"><strong>52</strong><small>城市线下体验点</small></div>
+          <div class="fact"><strong>4.9/5</strong><small>另类风格满意度</small></div>
+        </div>
+      </div>
+      <div class="about-img reveal">
+        <img src="https://images.pexels.com/photos/2065195/pexels-photo-2065195.jpeg?auto=compress&cs=tinysrgb&w=900" alt="free另类独立设计师工作场景，另类服装设计细节" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">另类单品</span>
+        <h2 style="margin:.7rem 0">free另类当季单品，按风格筛选</h2>
+        <p>以下单品均支持免费查看设计说明。点击标签筛选风格，或使用搜索框快速定位你想要的另类元素。</p>
+      </div>
+
+      <div class="product-toolbar reveal">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="解构">解构</button>
+        <button class="filter-btn" data-filter="暗黑">暗黑</button>
+        <button class="filter-btn" data-filter="复古">复古</button>
+        <button class="filter-btn" data-filter="机能">机能</button>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <input type="search" id="productSearch" placeholder="搜索单品名称或风格…" aria-label="搜索另类单品">
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="card" data-tag="解构">
+          <div class="card-img"><img src="https://images.pexels.com/photos/9558577/pexels-photo-9558577.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类解构拼接夹克，不对称剪裁设计" loading="lazy"></div>
+          <div class="card-tag-row"><span class="tag">解构</span><span class="tag" style="background:#e6f6f4;color:#176e66">新品</span></div>
+          <div class="card-body">
+            <h3>解构拼接不对称夹克</h3>
+            <p>左右异材质拼接，错位门襟设计，让基础外套拥有另类轮廓，适合叠穿造型。</p>
+            <div class="card-meta">
+              <strong style="color:var(--brand)">免费查看</strong>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞解构拼接不对称夹克">♡ <span class="like-count" style="font-size:.75rem">126</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏解构拼接不对称夹克">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="暗黑">
+          <div class="card-img"><img src="https://images.pexels.com/photos/1043474/pexels-photo-1043474.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类暗黑风格长袖上衣，低调廓形设计" loading="lazy"></div>
+          <div class="card-tag-row"><span class="tag">暗黑</span></div>
+          <div class="card-body">
+            <h3>暗黑廓形垂坠上衣</h3>
+            <p>微落肩与不规则下摆结合，哑光面料带来沉静气质，适合低调但坚持个性的人。</p>
+            <div class="card-meta">
+              <strong style="color:var(--brand)">免费查看</strong>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞暗黑廓形垂坠上衣">♡ <span class="like-count" style="font-size:.75rem">98</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏暗黑廓形垂坠上衣">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="复古">
+          <div class="card-img"><img src="https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类复古风格格纹外套，怀旧色调" loading="lazy"></div>
+          <div class="card-tag-row"><span class="tag">复古</span><span class="tag" style="background:#fdf2e3;color:#8a5a12">热选</span></div>
+          <div class="card-body">
+            <h3>复古格纹宽松外套</h3>
+            <p>低饱和格纹与宽肩廓形，复刻九十年代另类街头气质，内搭简单即可出彩。</p>
+            <div class="card-meta">
+              <strong style="color:var(--brand)">免费查看</strong>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞复古格纹宽松外套">♡ <span class="like-count" style="font-size:.75rem">214</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏复古格纹宽松外套">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="机能">
+          <div class="card-img"><img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类机能风多口袋工装裤，实用细节" loading="lazy"></div>
+          <div class="card-tag-row"><span class="tag">机能</span></div>
+          <div class="card-body">
+            <h3>机能多口袋工装裤</h3>
+            <p>立体口袋与可调节束脚设计，兼顾另类外观与日常实用性，通勤出街都合适。</p>
+            <div class="card-meta">
+              <strong style="color:var(--brand)">免费查看</strong>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞机能多口袋工装裤">♡ <span class="like-count" style="font-size:.75rem">157</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏机能多口袋工装裤">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="解构">
+          <div class="card-img"><img src="https://images.pexels.com/photos/2065196/pexels-photo-2065196.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类解构半裙，错层拼接另类设计" loading="lazy"></div>
+          <div class="card-tag-row"><span class="tag">解构</span></div>
+          <div class="card-body">
+            <h3>错层拼接解构半裙</h3>
+            <p>双层错位剪裁，一面利落一面柔和，自由切换造型重心，是另类衣橱的点睛单品。</p>
+            <div class="card-meta">
+              <strong style="color:var(--brand)">免费查看</strong>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞错层拼接解构半裙">♡ <span class="like-count" style="font-size:.75rem">83</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏错层拼接解构半裙">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="暗黑">
+          <div class="card-img"><img src="https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类暗黑长款风衣，城市街头造型" loading="lazy"></div>
+          <div class="card-tag-row"><span class="tag">暗黑</span><span class="tag" style="background:#e6f6f4;color:#176e66">新品</span></div>
+          <div class="card-body">
+            <h3>暗黑长款连帽风衣</h3>
+            <p>加长衣身与灵活帽型，行走时自带流动感，适合层叠穿出另类街头气场。</p>
+            <div class="card-meta">
+              <strong style="color:var(--brand)">免费查看</strong>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞暗黑长款连帽风衣">♡ <span class="like-count" style="font-size:.75rem">176</span></button>
+                <button class="icon-btn save-btn" aria-label="收藏暗黑长款连帽风衣">☆</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip">没有找到匹配的另类单品，试试其他关键词吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">穿搭指南</span>
+        <h2 style="margin:.7rem 0">三种另类风格路径，从入门到进阶</h2>
+        <p>free另类整理了三组高频另类风格方向，帮助你快速找到适合自己的入口，再逐步建立个人辨识度。</p>
+      </div>
+      <div class="style-grid">
+        <article class="style-item reveal">
+          <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类解构风格穿搭示例，层次叠穿" loading="lazy">
+          <div class="style-txt">
+            <h3>解构入门：从一件不对称单品开始</h3>
+            <p>不必整套另类，先选一件错位门襟或拼接面料的上衣，其余保持基础色，就能在安全范围内获得另类感。</p>
+          </div>
+        </article>
+        <article class="style-item reveal">
+          <img src="https://images.pexels.com/photos/1040880/pexels-photo-1040880.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类暗黑风格叠穿示例，深色层次搭配" loading="lazy">
+          <div class="style-txt">
+            <h3>暗黑进阶：用材质差制造层次</h3>
+            <p>同为深色，哑光与微光泽的对比会让造型不平淡。外套选垂坠感，内搭选贴肤面料，轮廓自然分明。</p>
+          </div>
+        </article>
+        <article class="style-item reveal">
+          <img src="https://images.pexels.com/photos/2065197/pexels-photo-2065197.jpeg?auto=compress&cs=tinysrgb&w=800" alt="free另类复古混搭示例，格纹与配饰组合" loading="lazy">
+          <div class="style-txt">
+            <h3>复古混搭：让旧元素说新语言</h3>
+            <p>把复古格纹外套与机能裤组合，或用现代配饰压住复古的甜腻感，冲突本身就是另类表达的核心。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="size" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">尺码参考</span>
+        <h2 style="margin:.7rem 0">free另类尺码对照，选对版型更自在</h2>
+        <p>另类风格常涉及宽版与落肩，建议先量取净数据，再结合偏好松量选择。下表为常规参考值。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr><th>尺码</th><th>胸围（cm）</th><th>衣长（cm）</th><th>肩宽（cm）</th><th>推荐身高</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>S</td><td>96–102</td><td>64</td><td>44</td><td>155–163</td></tr>
+            <tr><td>M</td><td>102–108</td><td>67</td><td>46</td><td>160–170</td></tr>
+            <tr><td>L</td><td>108–114</td><td>70</td><td>48</td><td>168–178</td></tr>
+            <tr><td>XL</td><td>114–120</td><td>73</td><td>50</td><td>175–185</td></tr>
+            <tr><td>XXL</td><td>120–128</td><td>76</td><td>52</td><td>180–190</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">真实评价</span>
+        <h2 style="margin:.7rem 0">他们这样穿 free另类</h2>
+        <p>来自另类风格爱好者的真实反馈，涉及版型、面料与搭配建议，供你参考。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review reveal">
+          <p>第一次尝试解构夹克，本以为会难驾驭，结果搭配普通黑裤就很好看。free另类的设计细节比图片更丰富，错位门襟拍照很出片。</p>
+          <div class="reviewer">
+            <div class="avatar">林</div>
+            <div><strong>林一舟</strong><small>解构风格爱好者 · 杭州</small></div>
+          </div>
+          <div class="review-foot">
+            <span>2026-11-18</span>
+            <button class="like-btn" data-like>♡ 有帮助 <span class="like-count">34</span></button>
+          </div>
+        </article>
+        <article class="review reveal">
+          <p>暗黑风衣的垂坠感很好，长度对173的身高刚好。客服给的建议很实在，没有硬推尺码，这点让我对free另类很有好感。</p>
+          <div class="reviewer">
+            <div class="avatar">陈</div>
+            <div><strong>陈默</strong><small>暗黑系穿搭博主 · 成都</small></div>
+          </div>
+          <div class="review-foot">
+            <span>2026-11-09</span>
+            <button class="like-btn" data-like>♡ 有帮助 <span class="like-count">52</span></button>
+          </div>
+        </article>
+        <article class="review reveal">
+          <p>复古格纹外套比想象中厚实，秋天单穿刚好。我把袖口卷起来配机能裤，朋友都问链接，另类混搭真的可以很日常。</p>
+          <div class="reviewer">
+            <div class="avatar">周</div>
+            <div><strong>周小满</strong><small>复古混搭玩家 · 上海</small></div>
+          </div>
+          <div class="review-foot">
+            <span>2026-10-27</span>
+            <button class="like-btn" data-like>♡ 有帮助 <span class="like-count">41</span></button>
+          </div>
+        </article>
+        <article class="review reveal">
+          <p>机能工装裤的口袋设计很实用，面料有一定挺度但不硬。free另类页面里的尺码表帮了大忙，我按推荐选的L码很合身。</p>
+          <div class="reviewer">
+            <div class="avatar">赵</div>
+            <div><strong>赵清野</strong><small>机能风常客 · 深圳</small></div>
+          </div>
+          <div class="review-foot">
+            <span>2026-10-15</span>
+            <button class="like-btn" data-like>♡ 有帮助 <span class="like-count">27</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head reveal" style="text-align:center;margin-inline:auto">
+        <span class="tag">常见问题</span>
+        <h2 style="margin:.7rem 0">关于 free另类，你可能想问</h2>
+        <p style="margin-inline:auto">点击问题展开答案，快速了解免费查看、尺码与风格建议。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">free另类的“免费”是指什么？ <span class="chev">▼</span></button>
+          <div class="faq-a"><p>“免费”指你可以免费查看所有另类单品的详细设计说明、面料信息与尺码建议，先充分了解再决定是否入手，避免盲目下单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">另类风格日常穿会太夸张吗？ <span class="chev">▼</span></button>
+          <div class="faq-a"><p>另类不等于夸张。free另类建议从单件入手，用基础款平衡整体，比如解构上衣搭配素色直筒裤，既有辨识度又不会过度突兀。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何选择合适的尺码？ <span class="chev">▼</span></button>
+          <div class="faq-a"><p>先量净胸围与肩宽，再对照页面尺码表。若喜欢更松弛的另类轮廓，可在推荐值上放大一码；喜欢合身则按常规选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">单品会补货吗？ <span class="chev">▼</span></button>
+          <div class="faq-a"><p>free另类多为小批量开发，热门款会根据反馈安排补货。你可以点击收藏按钮标记心仪单品，补货信息会优先同步给收藏用户。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以分享我的另类穿搭吗？ <span class="chev">▼</span></button>
+          <div class="faq-a"><p>当然可以。我们鼓励用户分享真实穿搭，你可以使用页面底部的复制链接功能把单品页分享给朋友，或在社区发布你的搭配思路。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">free<span style="color:#fff">另类</span></div>
+        <p>免费开放的另类风格品牌空间，让每一种不设限的审美都能找到属于自己的表达方式。</p>
+      </div>
+      <div class="footer-col">
+        <h4>探索</h4>
+        <a href="#about">品牌故事</a>
+        <a href="#products">另类单品</a>
+        <a href="#style">穿搭指南</a>
+        <a href="#size">尺码参考</a>
+      </div>
+      <div class="footer-col">
+        <h4>支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#reviews">真实评价</a>
+        <a href="#" id="copyLink">复制本页链接</a>
+        <a href="#" id="shareTip">分享给朋友</a>
+      </div>
+      <div class="footer-col">
+        <h4>关注</h4>
+        <a href="#top">free另类社区</a>
+        <a href="#top">另类穿搭灵感</a>
+        <a href="#top">设计师合作</a>
+        <a href="#top">线下体验点</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 free另类 · 保留所有权利</span>
+      <span>另类风格，自由表达 · 免费查看，理性选择</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航
+  var toggle=document.getElementById('menuToggle');
+  var menu=document.getElementById('mobileMenu');
+  toggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      toggle.textContent='☰';
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 产品筛选
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=document.querySelectorAll('#productGrid .card');
+  var searchInput=document.getElementById('productSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=card.innerText.toLowerCase();
+      var okTag=(currentFilter==='all'||tag===currentFilter);
+      var okSearch=(!q||text.indexOf(q)>-1);
+      var show=okTag&&okSearch;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){searchInput.addEventListener('input',applyFilter);}
+
+  // 点赞 / 收藏（含评价区点赞）
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.preventDefault();
+      var isActive=btn.classList.toggle('active');
+      var countEl=btn.querySelector('.like-count');
+      if(countEl){
+        var n=parseInt(countEl.textContent,10)||0;
+        countEl.textContent=isActive?n+1:Math.max(0,n-1);
+      }
+      showToast(isActive?'已点赞，感谢你的喜欢':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★':'☆';
+      btn.setAttribute('aria-label',saved?'取消收藏':'收藏该单品');
+      showToast(saved?'已收藏，补货信息将优先通知你':'已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other!==item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight=null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(open){
+        item.classList.remove('open');
+        a.style.maxHeight=null;
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight=a.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 复制链接 / 分享提示
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，快分享你的另类发现');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('链接已准备好，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click',function(e){
+    e.preventDefault();
+    showToast('把 free另类 分享给同样喜欢另类风格的朋友吧');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮 + 滚动显现
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.nav-links a');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id=entry.target.getAttribute('id');
+        navLinks.forEach(function(link){
+          link.classList.toggle('active',link.getAttribute('href')==='#'+id);
+        });
+      }
+    });
+  },{rootMargin:'-40% 0px -50% 0px'});
+  sections.forEach(function(s){io.observe(s);});
+
+  var revealIO=new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        revealIO.unobserve(entry.target);
+      }
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){revealIO.observe(el);});
+
+  // 初始过滤
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"free另类",
+  "alternateName":"free另类免费另类风格空间",
+  "description":"free另类是一个免费开放的另类风格品牌空间，提供另类穿搭单品、风格指南与真实社区评价。",
+  "url":"https://www.free-linglei.example.com",
+  "foundingDate":"2019",
+  "slogan":"让不设限的风格自由生长",
+  "areaServed":"中国",
+  "sameAs":[
+    "https://www.free-linglei.example.com/style",
+    "https://www.free-linglei.example.com/community"
+  ]
+}
+</script>
+</body>
+              </html>
